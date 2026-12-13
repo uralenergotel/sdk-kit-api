@@ -317,12 +317,20 @@ if (isset($jsonData['service'][$index20]['quantity'])) {
     $model->service[$index20]->quantity = $jsonData['service'][$index20]['quantity'];
 
 }
+if (isset($jsonData['service'][$index20]['comment'])) {
+    $model->service[$index20]->comment = $jsonData['service'][$index20]['comment'];
+
+}
 if (isset($jsonData['service'][$index20]['name'])) {
     $model->service[$index20]->name = $jsonData['service'][$index20]['name'];
 
 }
 if (isset($jsonData['service'][$index20]['currency_code'])) {
     $model->service[$index20]->currency_code = $jsonData['service'][$index20]['currency_code'];
+
+}
+if (isset($jsonData['service'][$index20]['service_code'])) {
+    $model->service[$index20]->service_code = $jsonData['service'][$index20]['service_code'];
 
 }
 if (isset($jsonData['service'][$index20]['payer_debitor'])) {

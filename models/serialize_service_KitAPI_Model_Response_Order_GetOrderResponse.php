@@ -281,11 +281,17 @@ if (null !== $model->service[$index11]->price) {
 if (null !== $model->service[$index11]->quantity) {
     $jsonData["service"][$index11]["quantity"] = $model->service[$index11]->quantity;
 }
+if (null !== $model->service[$index11]->comment) {
+    $jsonData["service"][$index11]["comment"] = $model->service[$index11]->comment;
+}
 if (null !== $model->service[$index11]->name) {
     $jsonData["service"][$index11]["name"] = $model->service[$index11]->name;
 }
 if (null !== $model->service[$index11]->currency_code) {
     $jsonData["service"][$index11]["currency_code"] = $model->service[$index11]->currency_code;
+}
+if (null !== $model->service[$index11]->service_code) {
+    $jsonData["service"][$index11]["service_code"] = $model->service[$index11]->service_code;
 }
 if (null !== $model->service[$index11]->payer_debitor) {
     $jsonData["service"][$index11]["payer_debitor"] = $model->service[$index11]->payer_debitor;

@@ -266,6 +266,8 @@ EOF;
             "quantity": "8.0",
             "price": "352.63",
             "currency_code": "RUB",
+            "service_code": "000000001",
+            "comment": "Доставка до терминала",
             "payer_debitor": "0002471443",
             "payer_short_name": "Дудник Николай Юрьевич",
             "nds": "20.00"
